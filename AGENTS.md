@@ -24,6 +24,8 @@ Ce dépôt est une template de bot Discord, sans commande ni table métier préi
 
 ## Structure et démarrage
 
+Démarrer le bot avec `node main.js` depuis la racine du projet.
+
 ~~~text
 main.js
 config.json

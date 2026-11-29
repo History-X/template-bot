@@ -5,7 +5,7 @@
 **Le socle de ton prochain bot Discord.**
 
 Une base JavaScript sans commande préinstallée, avec SQLite,<br>
-des gestionnaires récursifs et une console aux couleurs pastel.
+des gestionnaires récursifs et des logs personnalisables.
 
 ![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A5%2020.17.0-8FB9E8?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Discord.js](https://img.shields.io/badge/Discord.js-v14-AFCBFF?style=flat-square&logo=discord&logoColor=white)
@@ -29,21 +29,19 @@ npm ci
 cp .env.example .env
 ~~~
 
-Sous PowerShell, utilise `Copy-Item .env.example .env` pour la copie.
-
 Dans le [Discord Developer Portal](https://discord.com/developers/applications) :
 
 1. Crée ton application et son bot, puis renseigne son token dans `TOKEN` du fichier `.env`.
 2. Active **Server Members Intent** et **Message Content Intent**, utilisés par le `main.js` actuel.
 3. Invite le bot avec les scopes **`bot`** et **`applications.commands`**, et les permissions nécessaires à ton projet.
 
-Tu peux personnaliser l'activité du bot dans `config.json` → `system.status`, puis démarrer :
+Tu peux personnaliser l'activité du bot dans `config.json` → `system.status`, puis démarrer depuis la racine du projet :
 
 ~~~bash
-npm start
+node main.js
 ~~~
 
-**0 commande chargée est normal** : la template fournit l'infrastructure, sans commande ni table métier préinstallée. SQLite, les gestionnaires, les logs pastel et l'anti-crash sont déjà en place.
+**0 commande chargée est normal** : la template fournit l'infrastructure, sans commande ni table métier préinstallée. SQLite, les gestionnaires, les logs et l'anti-crash sont déjà en place.
 
 Le fichier `.env` et les bases locales sont ignorés par Git. Garde tes tokens dans `.env`.
 
