@@ -49,7 +49,7 @@ Le fichier `.env` et les bases locales sont ignorés par Git. Garde tes tokens d
 
 La documentation technique et les consignes de développement sont regroupées dans **[AGENTS.md](AGENTS.md)**.
 
-Donne accès au projet à ton assistant, ou fournis-lui ce fichier avec les fichiers concernés, puis demande :
+Donne accès au projet à ton agent, ou fournis-lui ce fichier avec les fichiers concernés, puis demande :
 
 > Lis AGENTS.md, examine le code concerné, puis ajoute la fonctionnalité demandée en respectant l'infrastructure existante.
 
