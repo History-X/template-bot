@@ -2,8 +2,6 @@
 
 # template-bot
 
-**Le socle de ton prochain bot Discord.**
-
 Une base JavaScript sans commande préinstallée, avec SQLite,<br>
 des gestionnaires récursifs et des logs personnalisables.
 
