@@ -1,0 +1,19 @@
+{
+    "system": {
+        "serverTestId": "",
+        "status": "Le Statut du bot",
+        "serverOwnerId": ""
+    },
+    "devId": [],
+    "database": {
+        "client": "sqlite3",
+        "connection": {
+            "filename": "./database.sqlite"
+        },
+        "useNullAsDefault": true,
+        "pool": {
+            "min": 0,
+            "max": 7
+        }
+    }
+}
